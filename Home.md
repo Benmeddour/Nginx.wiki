@@ -1,4 +1,3 @@
 Welcome to the Nginx wiki!
-# Introduction
-**NGINX** `pronounced "engine-x"` is a high-performance web server that also acts as a reverse proxy, load balancer, and HTTP cache. Known for its speed and efficiency, it’s widely used to accelerate websites, manage traffic spikes, and secure backend services. This guide explains NGINX’s core features and how to configure it for projects ranging from personal blogs to enterprise applications.
-# why we need nginx:
+in this wiki I will introduce you nginx different features and how is work , then we will go throw different btw nginx and appache
+and lastly we will go throw why need nginx and why use and how to use in different use case.
