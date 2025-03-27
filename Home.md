@@ -36,7 +36,7 @@ In this wiki, we'll explore:
 # Learn More
 Explore these guides:
 
-1. [NGINX: Definition, Features & Architecture](/NGINX: Definition, Features & Architecture)
+1. [NGINX: Definition, Features & Architecture](./NGINX: Definition, Features & Architecture)
 1. [NGINX vs Apache: Key Differences]()
 1. [Why & When to Use NGINX?]()
 1. [Practical NGINX Use Cases]()
