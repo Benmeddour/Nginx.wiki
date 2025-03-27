@@ -36,7 +36,7 @@ In this wiki, we'll explore:
 # Learn More
 Explore these guides:
 
-1. [NGINX: Definition, Features & Architecture](./NGINX: Definition, Features & Architecture)
-1. [NGINX vs Apache: Key Differences]()
-1. [Why & When to Use NGINX?]()
-1. [Practical NGINX Use Cases]()
+1. [NGINX: Definition, Features & Architecture](https://github.com/Benmeddour/Nginx/wiki/NGINX: Definition, Features & Architecture)
+1. [NGINX vs Apache: Key Differences](https://github.com/Benmeddour/Nginx/wiki/NGINX vs Apache: Key Differences)
+1. [Why & When to Use NGINX?](https://github.com/Benmeddour/Nginx/wiki/Why & When to Use NGINX?)
+1. [Practical NGINX Use Cases](https://github.com/Benmeddour/Nginx/wiki/Practical NGINX Use Cases)
