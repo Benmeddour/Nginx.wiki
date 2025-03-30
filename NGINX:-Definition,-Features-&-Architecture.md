@@ -91,12 +91,8 @@ NGINX uses a **master-worker** process model with an e**vent-driven**, **non-blo
 5. **Response** → Sends data back to the client.
 
 # To Summarize
-NGINX (engine x) is:
-* 🚀 An HTTP/HTTPS web server
-* 🔄 Reverse proxy & load balancer
-* 💾 Content cache accelerator
-* 📨 Mail proxy server
-* 🧩 Extensible via modules
+**NGINX** is a powerful and efficient web server that also functions as a reverse proxy, load balancer, and caching solution. It enhances performance, security, and scalability by efficiently handling thousands of connections using an event-driven, non-blocking architecture. Whether serving static content, managing traffic distribution, or securing web applications, NGINX is a versatile tool that optimizes modern web infrastructure. 🚀
+
 # References
 
 **Documentation**:
