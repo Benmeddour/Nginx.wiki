@@ -76,3 +76,6 @@ This hybrid model is often seen as the ideal architecture—leveraging NGINX’s
 * [Apache vs NGINX: How to Choose The Right One?](https://www.atatus.com/blog/apache-vs-nginx-comparison/)
 * [Apache vs Nginx: Practical Considerations](https://www.digitalocean.com/community/tutorials/apache-vs-nginx-practical-considerations)
 * [Difference between Apache and Nginx](https://www.geeksforgeeks.org/difference-between-apache-and-nginx/)
+
+### video: 
+* [Apache VS Nginx](https://youtu.be/9nyiY-psbMs?list=TLGGZINrMY8fhRwwODA0MjAyNQ)
