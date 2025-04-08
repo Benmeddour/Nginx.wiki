@@ -71,11 +71,13 @@ While each server has its strengths, many users combine _NGINX_ and _Apache_ to 
 This hybrid model is often seen as the ideal architecture—leveraging NGINX’s speed and connection handling with Apache’s power for dynamic content.
 
 # references
+### videos: 
+* [Apache VS Nginx](https://youtu.be/9nyiY-psbMs?list=TLGGZINrMY8fhRwwODA0MjAyNQ)
+* [Best Web Server? Apache vs Nginx vs OpenLiteSpeed (static content speed test)](https://youtu.be/BAMkvEvpol0)
+
+### Articles:
 * [Apache Vs NGINX – Which Is The Best Web Server for You?](https://serverguy.com/apache-vs-nginx/)
 * [Nginx vs Apache: Web Server Showdown](https://kinsta.com/blog/nginx-vs-apache/)
 * [Apache vs NGINX: How to Choose The Right One?](https://www.atatus.com/blog/apache-vs-nginx-comparison/)
 * [Apache vs Nginx: Practical Considerations](https://www.digitalocean.com/community/tutorials/apache-vs-nginx-practical-considerations)
 * [Difference between Apache and Nginx](https://www.geeksforgeeks.org/difference-between-apache-and-nginx/)
-
-### video: 
-* [Apache VS Nginx](https://youtu.be/9nyiY-psbMs?list=TLGGZINrMY8fhRwwODA0MjAyNQ)
